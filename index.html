@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+    #possword-box{
+        border-radius: 12px;
+        padding: 4px;
+        width: 200px;
+        display: none;
+        flex-direction: column;
+        background-color: #bbbbbb9e;
+        align-items: start;
+        justify-content: center;
+    }
+    
+    #requirement{
+        font-family: sans-serif;
+        font-size: 20px;
+        padding-left: 10px;
+        text-align: center;
+        color: red;
+       
+       
+        
+    }
+</style>
+<body>
+    <center>
+        <div style="margin: 0%;padding: 5%;"></div>
+        <div style="border: 2px solid blue; width: 350px;height: 350px; background-color: #bbbbbb9e; border-radius:30px;">
+        <h1>Password validator</h1>
+        <div id="password-box">
+            <p> Your possword must have:</p>
+            <div id="requirement">
+                <span id="character"> 8 characters</span>
+                <br>
+                <span id="upercase">1 upercase letter</span>
+                <br>
+                <span id="lowercase">1 lowercase letter</span>
+                <br>
+                <span id="symbol">1 special symbol</span>
+                <br>
+                <span id="number">1 number</span>
+            </div>
+        </div>
+        <br><br>
+        <input oninput="passwordValidator(event.target.value)"type="text" onfocus="showBox()"
+         style="border: red;"> 
+        </div>
+    </center>
+    <script src="script.js"></script>
+</body>
+</html>
